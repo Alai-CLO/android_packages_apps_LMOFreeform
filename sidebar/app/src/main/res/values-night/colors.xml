@@ -11,4 +11,9 @@
     <color name="text_color">#FFFFFF</color>
     <color name="surface">#2C2C2C</color>
     <color name="sideline_pill">#EFEFEF</color>
+    <color name="cmd_canvas">#FF08090C</color>
+    <color name="cmd_card">#FF111318</color>
+    <color name="cmd_stroke">#14FFFFFF</color>
+    <color name="cmd_on_surface">#FFF3F4F7</color>
+    <color name="cmd_on_surface_variant">#FF939AAA</color>
 </resources>

@@ -2,7 +2,7 @@
  * SPDX-FileCopyrightText: 2026 kenway214
  * SPDX-License-Identifier: Apache-2.0
  */
- 
+
 package com.libremobileos.sidebar.ui.sidebar
 
 import android.content.Context
@@ -18,9 +18,9 @@ class SidebarCustomizationActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        
+
         val sharedPrefs = getSharedPreferences(SidebarApplication.CONFIG, Context.MODE_PRIVATE)
-        
+
         setContent {
             SidebarTheme {
                 SidebarCustomizationSettingsPage(
@@ -28,7 +28,7 @@ class SidebarCustomizationActivity : ComponentActivity() {
                     onBack = { finish() },
                     onSettingChanged = {
                         // Handle setting changes if needed beyond SharedPreferences
-                    }
+                    },
                 )
             }
         }

@@ -30,7 +30,7 @@
             android:name=".ui.sidebar.SidebarSettingsActivity"
             android:exported="true"
             android:label="@string/sidebar_label"
-            android:theme="@style/Theme.SpaLib">
+            android:theme="@style/Theme.SidebarCommand">
             <intent-filter>
                 <action android:name="com.android.settings.action.IA_SETTINGS" />
             </intent-filter>
@@ -44,12 +44,12 @@
         <activity
             android:name=".ui.sidebar.SidebarPerAppConfigActivity"
             android:exported="false"
-            android:theme="@style/Theme.SidebarPerAppConfig"/>
+            android:theme="@style/Theme.SidebarCommand"/>
 
         <activity
             android:name=".ui.sidebar.SidebarCustomizationActivity"
             android:exported="false"
-            android:theme="@style/Theme.SpaLib"/>
+            android:theme="@style/Theme.SidebarCommand"/>
 
         <service android:name=".service.SidebarService"/>
         <service android:name=".service.SidebarMonitorService"/>
